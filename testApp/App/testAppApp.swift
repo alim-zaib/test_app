@@ -1,17 +1,12 @@
-//
-//  testAppApp.swift
-//  testApp
-//
-//  Created by Alim Zaib on 24/12/2025.
-//
-
 import SwiftUI
 
 @main
 struct testAppApp: App {
+    private let store: any AppDataStore = FileAppDataStore()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootTabView(store: store)
         }
     }
 }
